@@ -1,104 +1,158 @@
-🏥 Hospital Management System Analytics Dashboard
-📌 Project Overview
+# Hospital Management System Analytics Dashboard
 
-This project focuses on analyzing hospital operations using Power BI, SQL, and DAX to provide actionable insights into patient appointments, doctor performance, treatment distribution, payment methods, and patient demographics.
-The dashboard helps hospital administrators monitor key performance indicators (KPIs), identify operational bottlenecks, and support data-driven decision-making.
+## Overview
 
-🎯 Business Objective
-The primary objective of this project is to:
+This project focuses on analyzing hospital operations using Power BI, SQL, and DAX to uncover insights related to patient appointments, doctor performance, treatment distribution, patient demographics, and payment behavior. The dashboard provides actionable insights to support hospital administration, resource planning, and operational decision-making.
 
-Monitor appointment trends and patient flow
-Analyze doctor performance and department workload
-Identify appointment cancellation and no-show patterns
-Understand patient demographics and treatment trends
-Evaluate payment behavior and financial insights
-Support hospital resource planning and operational efficiency
+## Objectives
 
-🛠️ Tools & Technologies
-Power BI
-SQL
-DAX
-Excel
-Data Modeling
-Data Visualization
+- Analyze hospital appointment trends.
+- Monitor appointment cancellations and no-show rates.
+- Evaluate doctor performance and department workload.
+- Understand patient demographics and treatment patterns.
+- Analyze payment methods and billing behavior.
+- Generate insights for operational efficiency and resource allocation.
 
-📂 Dataset Information
-The project uses healthcare-related datasets containing:
+## Dataset Information
 
-Patients
-Doctors
-Appointments
-Treatments
-Billing
-Tables Used
-Patients
-Doctors
-Appointments
-Treatments
-Billing
+- Dataset: Hospital Management System Data
+- Records Analyzed: 200+
+- Domain: Healthcare Analytics
+- Tool Used: Power BI
 
-📊 Key KPIs
-Total Patients
-Total Doctors
-Total Appointments
-Cancellation Rate
-No-Show Rate
+## Key Fields
 
-📈 Dashboard Features
-APPOINTMENT STATUS DISTRIBUTION
-     Completed Appointments
-     Scheduled Appointments
-     Cancelled Appointments
-     No-Show Appointments
-DOCTOR PERFORMANCE ANALYSIS
-     Appointment count by doctor
-     Top-performing doctors
-     Resource utilization insights
-APPOINTMENTS BY DEPARTMENT
-     Department workload analysis
-     High-demand specialties identification
-PATIENT GENDER DISTRIBUTION
-     Male vs Female patient analysis
-PATIENT AGE GROUP DISTRIBUTION
-     Age group segmentation
-     Patient demographic insights
-MONTHLY APPOINTMENT TREND
-     Appointment volume trends over time
-     Seasonal demand analysis
-PAYMENT METHOD ANALYSIS
-     Cash Payments
-Insurance Payments
-     Credit Card Payments
-TREATMENT DISTRIBUTION BY TYPE
-     Most common treatment categories
-     Treatment frequency analysis
+### Patients
 
-🔍 Key Insights
-Identified a 25.5% Appointment Cancellation Rate
-Identified a 26% No-Show Rate
-Analyzed doctor performance and department workload
-Evaluated patient demographics based on age and gender
-Tracked monthly appointment trends
-Analyzed payment behavior across multiple payment methods
-Provided insights to improve hospital operational planning and resource allocation
+- Patient ID
+- Gender
+- Date of Birth
+- Registration Date
 
-📊 Skills Demonstrated
-Data Cleaning
-Data Modeling
-DAX Calculations
-KPI Development
-Interactive Dashboard Design
-Data Visualization
-Business Intelligence Reporting
-Healthcare Data Analytics
+### Doctors
 
-🚀 Outcome
-Developed an interactive healthcare analytics dashboard that enables hospital administrators to monitor appointments, evaluate doctor performance, understand patient demographics, analyze payment trends, and make data-driven operational decisions.
+- Doctor ID
+- Specialization
+- Years of Experience
 
+### Appointments
 
-👨‍💻 Author
-JYOTHIKA T
+- Appointment ID
+- Appointment Date
+- Appointment Time
+- Status
 
-Data Analyst
-Power BI Developer
-SQL Enthusiast
+### Treatments
+
+- Treatment ID
+- Treatment Type
+- Cost
+
+### Billing
+
+- Bill ID
+- Amount
+- Payment Method
+- Payment Status
+
+## Data Preparation
+
+- Cleaned and transformed data using Power Query.
+- Validated data quality and handled missing values.
+- Built relationships between tables.
+- Created calculated columns and DAX measures.
+
+## KPIs
+
+### Total Patients
+
+Measures the total number of registered patients.
+
+### Total Doctors
+
+Tracks the number of available doctors.
+
+### Total Appointments
+
+Measures appointment volume.
+
+### Cancellation Rate
+
+Monitors appointment cancellations.
+
+### No-Show Rate
+
+Tracks missed appointments.
+
+## Dashboard Visualizations
+
+### Appointment Status Distribution
+
+Analyzes Completed, Scheduled, Cancelled, and No-Show appointments.
+
+### Doctor Performance Analysis
+
+Identifies top-performing doctors.
+
+### Appointments by Department
+
+Evaluates specialization workload.
+
+### Patient Gender Distribution
+
+Analyzes gender-wise patient demographics.
+
+### Patient Age Group Distribution
+
+Segments patients into different age groups.
+
+### Monthly Appointment Trend
+
+Tracks appointment activity over time.
+
+### Treatment Distribution by Type
+
+Highlights the most common treatments.
+
+### Payment Method Analysis
+
+Analyzes Cash, Insurance, and Credit Card payments.
+
+## Key Insights
+
+- Processed over 200 hospital appointments.
+- Identified a 25.5% cancellation rate.
+- Identified a 26% no-show rate.
+- Analyzed doctor performance and department workload.
+- Evaluated patient demographics using age and gender.
+- Tracked monthly appointment trends.
+- Analyzed payment behavior and billing patterns.
+
+## Tools & Technologies
+
+- Power BI
+- SQL
+- DAX
+- Power Query
+- Microsoft Excel
+- Data Visualization
+
+## Business Impact
+
+The dashboard enables hospitals to:
+
+- Improve appointment management.
+- Monitor doctor performance.
+- Reduce cancellation and no-show impact.
+- Optimize resource allocation.
+- Support data-driven decision-making.
+
+## Dashboard Preview
+
+(Add Dashboard Screenshot Here)
+
+## Author
+
+**Saran Jyo**
+
+Aspiring Data Analyst | Power BI | SQL | Python | Excel
